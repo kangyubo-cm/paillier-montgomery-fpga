@@ -1,0 +1,223 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat Feb  7 09:37:43 2026
+# Process ID: 21411
+# Current directory: /home/kangyubo/paillier_vitis4/.run/21364/hw_em/device0/binary_0/behav_waveform/xsim
+# Command line: xsim -log simulate.log -mode tcl -source {xsim.dir/pfm_top_wrapper_behav/xsim_script.tcl}
+# Log file: /home/kangyubo/paillier_vitis4/.run/21364/hw_em/device0/binary_0/behav_waveform/xsim/simulate.log
+# Journal file: /home/kangyubo/paillier_vitis4/.run/21364/hw_em/device0/binary_0/behav_waveform/xsim/xsim.jou
+# Running On: KYB, OS: Linux, CPU Frequency: 3094.096 MHz, CPU Physical cores: 16, Host memory: 8229 MB
+#-----------------------------------------------------------
+source xsim.dir/pfm_top_wrapper_behav/xsim_script.tcl
+# xsim {pfm_top_wrapper_behav} -wdb {xilinx_u250_gen3x16_xdma_4_1_202210_1-0-krnl_paillier_hw_emu.wdb} -autoloadwcfg -tclbatch {pfm_top_wrapper.tcl} -key {Behavioral:sim_1:Functional:pfm_top_wrapper} -protoinst {protoinst_files/bd_f615.protoinst} -protoinst {protoinst_files/bd_2b97.protoinst} -protoinst {protoinst_files/bd_d216.protoinst} -protoinst {protoinst_files/pfm_dynamic.protoinst} -protoinst {protoinst_files/bd_448f.protoinst} -protoinst {protoinst_files/bd_387c.protoinst} -protoinst {protoinst_files/pfm_top.protoinst} -protoinst {./dr_behav.protoinst}
+WARNING::[ XTLM::751 ] Deprecated.! Please instantiate Memory Manager with this pointer (sc_module pointer).
+WARNING::[ XTLM::751 ] Deprecated.! Please instantiate Memory Manager with this pointer (sc_module pointer).
+WARNING::[ XTLM::751 ] Deprecated.! Please instantiate Memory Manager with this pointer (sc_module pointer).
+WARNING::[ XTLM::751 ] Deprecated.! Please instantiate Memory Manager with this pointer (sc_module pointer).
+
+Warning: (W570) attempt to use an empty process handle ignored: dont_initialize()
+In file: sc_process_handle.h:290
+WARNING::[ XTLM::751 ] Deprecated.! Please instantiate Memory Manager with this pointer (sc_module pointer).
+
+Info: (I804) /IEEE_Std_1666/deprecated: sc_object::get_parent() is deprecated, use get_parent_object() instead
+
+Info: (I804) /IEEE_Std_1666/deprecated: sc_sensitive_pos is deprecated use sc_sensitive << with pos() instead
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_f615.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_f615.protoinst for the following reason(s):
+There are no instances of module "bd_f615" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_2b97.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_2b97.protoinst for the following reason(s):
+There are no instances of module "bd_2b97" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d216.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/S04_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/interconnect_m00_axi_mem00/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/interconnect_m00_axi_mem00/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/interconnect_m00_axi_mem00/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/rs_m00_axi/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//interconnect/rs_m00_axi/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//memory/S_AXI_CTRL
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst/memory_subsystem/inst//memory/interconnect_ddrmem_ctrl/S_AXI
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/pfm_dynamic.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//axi_bram_null_0/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//krnl_paillier_1/S_AXI_CONTROL
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//krnl_paillier_1/m_axi_gmem
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S02_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S03_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S04_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//memory_subsystem/S_AXI_CTRL
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//profile_vip_0/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//profile_vip_0/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/PLP_S_AXI_CTRL_USER_00
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m01_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m01_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m01_couplers/m01_regslice/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/m01_couplers/m01_regslice/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/s00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/s00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/xbar/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/xbar/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/interconnect_axilite_user_0/xbar/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr0/to_delete_kernel_ctrl_0/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/PLP_S_AXI_CTRL_USER_01
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/auto_cc/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/auto_cc/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/m01_regslice/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/m01_couplers/m01_regslice/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/s00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/s00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/xbar/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/xbar/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/interconnect_axilite_user_1/xbar/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr1/to_delete_kernel_ctrl_1/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/PLP_S_AXI_CTRL_USER_02
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/interconnect_axilite_user_2/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/interconnect_axilite_user_2/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/interconnect_axilite_user_2/s00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/interconnect_axilite_user_2/s00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr2/to_delete_kernel_ctrl_2/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/PLP_S_AXI_CTRL_USER_03
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/interconnect_axilite_user_3/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/interconnect_axilite_user_3/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/interconnect_axilite_user_3/s00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/interconnect_axilite_user_3/s00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//slr3/to_delete_kernel_ctrl_3/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/M02_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/M03_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/M04_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/S02_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i/pfm_dynamic_inst//smartconn_data_0/S03_AXI
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_448f.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_448f.protoinst for the following reason(s):
+There are no instances of module "bd_448f" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_387c.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_387c.protoinst for the following reason(s):
+There are no instances of module "bd_387c" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/pfm_top.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_M_AXI_DATA_C2H_00
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_M_AXI_DATA_U2S_00
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_CTRL_USER_00
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_CTRL_USER_01
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_CTRL_USER_02
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_CTRL_USER_03
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_DATA_H2C_00
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_DATA_H2C_01
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_DATA_H2C_02
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//pfm_dynamic_inst/PLP_S_AXI_DATA_H2C_03
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/C0_DDR4_S_AXI_CTRL_0
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M02_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M03_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M_AXI1
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M_AXI2
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/M_AXIMM
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/S_AXIMM
+INFO: [Wavedata 42-564]   Found protocol instance at /pfm_top_wrapper/pfm_top_i//static_region/axi_clock_converter_0/M_AXI
+INFO: [Common 17-14] Message 'Wavedata 42-564' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Wavedata 42-565] Reading protoinst file ./dr_behav.protoinst
+Time resolution is 1 ps
+source pfm_top_wrapper.tcl
+## if { [file exists vitis_params.tcl] } {
+##   source vitis_params.tcl
+## }
+## if { [info exists ::env(USER_PRE_SIM_SCRIPT)] } {
+##   if { [catch {source $::env(USER_PRE_SIM_SCRIPT)} msg] } {
+##     puts $msg
+##   }
+## }
+## if { [file exists pre_sim_tool_scripts.tcl] } {
+##   source pre_sim_tool_scripts.tcl
+## }
+### if { [file exists preprocess_profile.tcl] } {
+###   if { [catch {source -notrace preprocess_profile.tcl} msg] } {
+###     puts $msg 
+###   }
+### }
+### if { [info exists ::env(XILINX_SC_HW_EMU)] } {
+###   source $::env(XILINX_VITIS)/system_compiler/examples/sc_hw_emu_pre_xsim.tcl
+### }
+## puts "We are running simulator for infinite time. Added some default signals in the waveform. You can pause simulation and add signals and then resume the simulaion again."
+We are running simulator for infinite time. Added some default signals in the waveform. You can pause simulation and add signals and then resume the simulaion again.
+## puts ""
+
+## puts "Stopping at breakpoint in simulator also stops the host code execution"
+Stopping at breakpoint in simulator also stops the host code execution
+## puts ""
+
+## if { [info exists ::env(VITIS_LAUNCH_WAVEFORM_GUI) ] } {
+##   run 1ns
+## } else {
+##   run all
+## }
+-> v30 setup
+slot_size=0x1000
+num_slots=16
+num_slot_masks=1
+num_cus=3
+num_cu_masks=1
+cu_offset=16
+cu_base_address=0x0
+cq_int_enabled=0
+mb_host_int_enabled=0
+dataflow_enabled=0
+kds_30=0
+dmsg=0
+echo=0
+polling=1
+cu interrupt mask : cannot convert
+<- setup
+$stop called at time : 999004761 ps
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 1291.910 ; gain = 0.000 ; free physical = 6336 ; free virtual = 9183
+## if { [file exists post_sim_tool_scripts.tcl] } {
+##   source post_sim_tool_scripts.tcl
+## }
+### if { [file exists profile.tcl] } {
+###   if { [catch {source -notrace profile.tcl } msg] } {
+###     puts $msg
+###   }
+### }
+Waiting for protocol analyzers to complete...
+Done!
+### if { [info exists ::env(XILINX_SC_HW_EMU)] } {
+###   source $::env(XILINX_VITIS)/system_compiler/examples/sc_hw_emu_post_xsim.tcl
+### }
+## if { [info exists ::env(VITIS_LAUNCH_WAVEFORM_BATCH) ] } {
+##   if { [info exists ::env(USER_POST_SIM_SCRIPT) ] } {
+##     if { [catch {source $::env(USER_POST_SIM_SCRIPT)} msg] } {
+##       puts $msg
+##     }
+##   }
+##   quit
+## }
+INFO: xsimkernel Simulation Memory Usage: 210888 KB (Peak: 276416 KB), Simulation CPU Usage: 11340 ms
+INFO: [Common 17-206] Exiting xsim at Sat Feb  7 09:38:03 2026...

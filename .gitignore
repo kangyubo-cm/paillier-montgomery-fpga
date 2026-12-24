@@ -1,0 +1,39 @@
+# ---- Vivado 工程与构建产物 ----
+*.Xil/
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.dcp
+*.ltx
+*.bit
+*.sdb
+*.xdbg
+vivado.lock
+
+# ---- Vitis / XRT 构建产物（体积较大的二进制）----
+*.xo
+*.xclbin
+*.xsa
+*.o
+*.so
+*.exe
+*.out
+*.build/
+*.link/
+pack_out/
+
+# ---- 例外：保留仓库里特意收录的调试日志 ----
+!vitis/logs/*.log
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db

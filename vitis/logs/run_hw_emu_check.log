@@ -1,0 +1,11 @@
+INFO: [HW-EMU 05] Path of the simulation directory : /home/kangyubo/paillier_vitis4/.run/21364/hw_em/device0/binary_0/behav_waveform/xsim
+
+ server socket name is	/tmp/kangyubo/device0_0_21364
+INFO: [HW-EMU 01] Hardware emulation runs simulation underneath. Using a large data set will result in long simulation times. It is recommended that a small dataset is used for faster execution. The flow uses approximate models for Global memories and interconnect and hence the performance data generated is approximate.
+configuring penguin scheduler mode
+scheduler config ert(0), dataflow(0), slots(16), cudma(0), cuisr(0), cdma(0), cus(1)
+OUT[0] = 0x6c882b64c8a5c7aa, 0xfeea0759ad8d90fd, 0xc389064a8dba0f13, 0xee4130020db46948, 0x86179c5f60fac224, 0x4181665dd395dab0, 0xb06791bf3e7fd880, 0x1c57e5a888a4ebff
+PASS
+INFO: [HW-EMU 06-0] Waiting for the simulator process to exit
+INFO: [HW-EMU 06-1] All the simulator processes exited successfully
+INFO: [HW-EMU 07-0] Please refer the path "/home/kangyubo/paillier_vitis4/.run/21364/hw_em/device0/binary_0/behav_waveform/xsim/simulate.log" for more detailed simulation infos, errors and warnings.
