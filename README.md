@@ -2,7 +2,7 @@
 
 用 Verilog 从零实现 radix-2 Montgomery 模乘，在此基础上搭出 Paillier 同态加法算子，再把它封装成 Vitis RTL Kernel（AXI4-Lite 控制 + 512-bit AXI4 主接口），并写了配套的 XRT Host 程序，在 Alveo U250 上跑通了硬件仿真（hw_emu）。
 
-这是《人工智能算法基础》课程大作业的四问完整解答，题目原文见 [`docs/FPGA测试.pdf`](docs/FPGA测试.pdf)。
+这是 `docs/FPGA测试.pdf` 中四道题目的完整解答，题目原文见 [`docs/FPGA测试.pdf`](docs/FPGA测试.pdf)。
 
 ## 四问与仓库内容对应
 
@@ -18,7 +18,7 @@
 ```
 .
 ├── docs/
-│   └── FPGA测试.pdf                       课程任务书
+│   └── FPGA测试.pdf                       任务书（题目原文）
 ├── rtl/
 │   ├── montgomery_mul.v                   radix-2 位串行 Montgomery 模乘器
 │   ├── paillier_hadd.v                    Paillier 同态加法算子（4 次 MonPro 的状态机）
